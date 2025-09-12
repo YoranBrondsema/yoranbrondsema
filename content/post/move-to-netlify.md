@@ -5,9 +5,9 @@ slug: "move-to-netlify"
 tags: ["Computer things"]
 ---
 
-In <a href="{{< ref "post/yoranbrondsema-com-v2-0.md" >}}">a previous post</a> I
+In [a previous post]({{< ref "post/yoranbrondsema-com-v2-0.md" >}}) I
 explained that I used a simple FTP server to deploy this blog. However, I have
-since moved to <a href="https://www.netlify.com/">Netlify</a> after I heard
+since moved to [Netlify](https://www.netlify.com/) after I heard
 about it in a Hacker News thread. It offers the following advantages:
 
 * It hooks into the repository on GitHub so every push to the `master` branch
@@ -15,9 +15,8 @@ about it in a Hacker News thread. It offers the following advantages:
   scripts.
 * It acts as a CDN so it should be quicker to load (I haven't measured this).
   Previously, it was hosted on a single server in France through OVH.
-* It takes care of HTTPS certificate setup and renewal through the awesome <a
-  href="https://letsencrypt.org/">Let's Encrypt</a> service.
-* Most importantly, it <a href="https://www.netlify.com/pricing/">is free</a>
+* It takes care of HTTPS certificate setup and renewal through the awesome [Let's Encrypt](https://letsencrypt.org/) service.
+* Most importantly, it [is free](https://www.netlify.com/pricing/)
   for the features that I use. Let's hope it stays that way!
 
 I have found no disadvantages except that I now rely on an external service to

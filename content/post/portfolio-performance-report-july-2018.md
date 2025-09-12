@@ -9,7 +9,7 @@ description: "The first report of my passive investment portfolio, from between 
 
 In December of 2017, I started acquiring the first assets of my investment
 portfolio. Since I thought my experience would be useful to other Belgian
-investors, I decided to document it through my blog. I subsequently wrote about <a href="{{< ref "post/passive-investing-in-belgium.md" >}}">passive investing in Belgium</a> and <a href="{{< ref "post/my-asset-allocation.md" >}}">the asset allocation in my portfolio</a>.
+investors, I decided to document it through my blog. I subsequently wrote about [passive investing in Belgium]({{< ref "post/passive-investing-in-belgium.md" >}}) and [the asset allocation in my portfolio]({{< ref "post/my-asset-allocation.md" >}}).
 
 This is the first report of the performance of my portfolio. It covers December
 2017 up until June 30th 2018.

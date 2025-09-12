@@ -8,11 +8,11 @@ description: "Q3 2018 results of my passive investing portfolio."
 ---
 
 ## Changes in the composition of my portfolio
-Since <a href="{{< ref "post/portfolio-performance-report-july-2018.md" >}}">last quarter</a>, I made a few changes to my portfolio. I didn't change any weightings but replaced all of the EU-centric funds with more global funds. This way, I am reducing the exposure to financial problems that may arise in the EU.
+Since [last quarter]({{< ref "post/portfolio-performance-report-july-2018.md" >}}), I made a few changes to my portfolio. I didn't change any weightings but replaced all of the EU-centric funds with more global funds. This way, I am reducing the exposure to financial problems that may arise in the EU.
 
-- **Government bonds** I replaced <a href="https://www.justetf.com/en/etf-profile.html?query=LU0908508731&groupField=index&from=search&isin=LU0908508731">MAA</a> with <a href="https://www.justetf.com/en/etf-profile.html?query=LU0908508731&groupField=index&from=search&isin=LU0908508731">XG7S</a>. At 0.20% TER, XG7S is slightly more expensive. However, it tracks the FTSE World Government Bond Index, which consists of bonds of all developed countries, whereas MAA only has European bonds.
-- **Small cap** I replaced <a href="https://www.justetf.com/en/etf-profile.html?isin=LU1291101555">EESM</a> with <a href="https://www.justetf.com/en/etf-profile.html?query=IE00BF4RFH31&groupField=index&from=search&isin=IE00BF4RFH31">IUSN</a>. EESM tracks MSCI Europe Small Caps whereas IUSN tracks MSCI World Small Caps.
-- **REIT** I replaced <a href="https://www.justetf.com/en/etf-profile.html?isin=LU1291101555">EPRE</a> with <a href="https://www.justetf.com/en/etf-profile.html?isin=LU1437018838">EPRA</a>.
+- **Government bonds** I replaced [MAA](https://www.justetf.com/en/etf-profile.html?query=LU0908508731&groupField=index&from=search&isin=LU0908508731) with [XG7S](https://www.justetf.com/en/etf-profile.html?query=LU0908508731&groupField=index&from=search&isin=LU0908508731). At 0.20% TER, XG7S is slightly more expensive. However, it tracks the FTSE World Government Bond Index, which consists of bonds of all developed countries, whereas MAA only has European bonds.
+- **Small cap** I replaced [EESM](https://www.justetf.com/en/etf-profile.html?isin=LU1291101555) with [IUSN](https://www.justetf.com/en/etf-profile.html?query=IE00BF4RFH31&groupField=index&from=search&isin=IE00BF4RFH31). EESM tracks MSCI Europe Small Caps whereas IUSN tracks MSCI World Small Caps.
+- **REIT** I replaced [EPRE](https://www.justetf.com/en/etf-profile.html?isin=LU1291101555) with [EPRA](https://www.justetf.com/en/etf-profile.html?isin=LU1437018838).
 
 This is what my portfolio looks like today:
 

@@ -6,8 +6,8 @@ tags: ["Investing"]
 toc: true
 ---
 
-In previous posts, I talked about <a href="{{< ref "post/an-intro-to-passive-investing.md" >}}">passive investing</a>
-and its <a href="{{< ref "post/passive-investing-in-belgium.md" >}}">Belgium-specific matters</a>.
+In previous posts, I talked about [passive investing]({{< ref "post/an-intro-to-passive-investing.md" >}})
+and its [Belgium-specific matters]({{< ref "post/passive-investing-in-belgium.md" >}}).
 I will now discuss asset allocation, which is one of the most important topics
 in investing. It'll be more of a theoretical post but I will elaborate on some
 core principles that I think are important.

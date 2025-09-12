@@ -18,8 +18,8 @@ invests in index funds and ETFs:
 3. tax on capital gains for bonds
 4. tax on trading accounts
 
-What follows is an overview of those taxes. I provide some links <a href="{{< relref "#want-to-know-more" >}}">at the end</a>
-if you want dig a bit deeper.
+What follows is an overview of those taxes. I provide some links [at the end]({{< relref "#want-to-know-more" >}})
+if you want to dig a bit deeper.
 
 ## Word of caution
 The information presented here is up-to-date at the time of writing (December
@@ -31,7 +31,7 @@ There's a tax on the transaction every time you buy or sell a security. If the
 ETF you are purchasing or selling is registered on a particular list maintained
 by the European Economic Area, then the tax equals 0.12% of the transaction
 amount. Otherwise, it's 0.35%. Fortunately, most ETFs available in Europe are on
-this list. All the funds in <a href="{{< ref "post/portfolio-performance-report-q3-2018.md" >}}">my portfolio</a>
+this list. All the funds in [my portfolio]({{< ref "post/portfolio-performance-report-q3-2018.md" >}})
 are.
 
 There is not really a strategy to reduce this tax. Since it's a percentage,
@@ -49,9 +49,9 @@ benefit is that you don't have to spend time on deciding how to reinvest the
 dividends. After all, when you are a passive investor, you want to spend the
 least amount of time possible managing your investments!
 
-In <a href="{{< ref "post/portfolio-performance-report-q3-2018.md" >}}">my portfolio</a>,
+In [my portfolio]({{< ref "post/portfolio-performance-report-q3-2018.md" >}}),
 you will only see accumulating funds. I also wrote about what be careful about when selecting a fund in my post about
-<a href="{{< ref "post/passive-investing-in-belgium.md" >}}">passive investing in Belgium</a>.
+[passive investing in Belgium]({{< ref "post/passive-investing-in-belgium.md" >}}).
 
 ## Tax on capital gains for bonds (also called the Reynders-tax)
 For funds that consist of at least 10% bonds, there is a 30% tax on the profits
@@ -79,7 +79,7 @@ when you do your taxes for the year 2019.
 
 ## Want to know more?
 If you want to know more about the topic, I refer you Wikifin's pages in
-<a href="https://www.wikifin.be/nl/themas/sparen-en-beleggen/sleutelvragen/belastingen">Dutch</a> or <a href="https://www.wikifin.be/fr/thematiques/epargner-et-investir/questions-cles/la-fiscalite-de-lepargne-et-des-placements">French</a>.
+[Dutch](https://www.wikifin.be/nl/themas/sparen-en-beleggen/sleutelvragen/belastingen) or [French](https://www.wikifin.be/fr/thematiques/epargner-et-investir/questions-cles/la-fiscalite-de-lepargne-et-des-placements).
 Wikifin is a website maintained by the FSMA, which is the Belgian regulator for
 the financial sector. Their information is therefore trustworthy and
 independent.

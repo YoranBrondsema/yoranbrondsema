@@ -1,11 +1,11 @@
 <footer id="footer">
-    {{ if .Site.Social }}
+    {{ if .Site.Params.Social }}
         {{ partial "social.html" . }}
     {{ end }}
 
     <p class="small">
       {{ if .Site.Params.enableRSS }}
-        <a class="cta" href="{{ .Site.RSSLink }}">RSS</a><br>
+        <a class="cta" href="{{ .Site.BaseURL }}index.xml">RSS</a><br>
       {{ end }}
 
       Code available on <a href="https://github.com/YoranBrondsema/yoranbrondsema">GitHub</a>

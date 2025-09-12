@@ -47,8 +47,8 @@ so I perform a deployment after each Git push:
     hugodeploy
 
 
-*Update (Nov 30th 2017): The blog is now <a href="{{< ref
-"post/move-to-netlify.md" >}}">hosted on Netlify</a>.*
+*Update (Nov 30th 2017): The blog is now [hosted on Netlify]({{< ref
+"post/move-to-netlify.md" >}}).*
 
 ## Conclusion
 It's a shame the old blog was deleted but it's an opportunity to start afresh.

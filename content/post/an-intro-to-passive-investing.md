@@ -51,4 +51,4 @@ are differences between ETFs and index funds but the main point is that both
 follow a collection of stocks instead of an individual stock.
 
 ## How do I start investing in Belgium?
-Please see my next post <a href="{{< ref "post/passive-investing-in-belgium.md" >}}">Passive investing in Belgium</a>.
+Please see my next post [Passive investing in Belgium]({{< ref "post/passive-investing-in-belgium.md" >}}).

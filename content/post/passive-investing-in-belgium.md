@@ -6,8 +6,7 @@ tags: ["Investing"]
 toc: true
 ---
 
-In the <a href="{{< ref "post/an-intro-to-passive-investing.md"
->}}">first part</a>, I gave an introduction to passive investing. In this post,
+In the [first part]({{< ref "post/an-intro-to-passive-investing.md" >}}), I gave an introduction to passive investing. In this post,
 I will describe my experiences starting investing in Belgium.
 
 ## How do I buy ETFs?
@@ -34,7 +33,7 @@ Defining the right portfolio is probably the most important and most difficult
 task for every investor. The topic is very big and I don't feel qualified enough
 to give advice here. Furthermore, the composition of your portfolio is dependent
 on your appetite for risk, your age and your income. Instead, I point you to
-the <a href="{{< relref "#resources" >}}">Resources</a> section below to learn
+the [Resources]({{< relref "#resources" >}}) section below to learn
 more about asset allocation.
 
 ### justETF

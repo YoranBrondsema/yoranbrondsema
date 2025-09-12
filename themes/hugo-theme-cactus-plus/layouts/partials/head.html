@@ -14,7 +14,7 @@
       <meta name="description" content="{{ .Site.Params.description }}">
     {{ end }}
 
-		{{ .Hugo.Generator }}
+		{{ hugo.Generator }}
     <title>
       {{ if (and (not .Page.IsHome) .Page.Title) }}
         {{ .Page.Title }} |
@@ -31,7 +31,7 @@
 		{{ end }}
 
 		{{ if .Site.Params.enableRSS }}
-		<link href="{{ .Site.RSSLink }}" rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" />
+		<link href="{{ .Site.BaseURL }}index.xml" rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" />
 		{{ end }}
 
     {{ if hugo.IsProduction }}

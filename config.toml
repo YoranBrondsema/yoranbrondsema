@@ -2,7 +2,8 @@ baseURL = "https://yoranbrondsema.com/"
 languageCode = "en-gb"
 title = "Yoran Brondsema"
 theme = "hugo-theme-cactus-plus"
-paginate = 200
+[pagination]
+  pagerSize = 200
 
 [params]
   name = "Yoran Brondsema"

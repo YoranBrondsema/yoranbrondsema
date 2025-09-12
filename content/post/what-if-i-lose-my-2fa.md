@@ -6,7 +6,7 @@ date: 2018-05-01T20:42:46-05:00
 ## Be prepared for the day you lose your phone
 
 Last weekend I released a little side-project called
-<a href="https://www.whatifilosemy2fa.com/">What If I Lose My 2FA</a>. The impetus
+[What If I Lose My 2FA](https://www.whatifilosemy2fa.com/). The impetus
 was the famous "Boot Loop of Death" that happened to my Nexus 5X a couple of
 weeks ago. I got the phone fixed in the end but only after having to reinstall a
 fresh version of Android.
@@ -30,12 +30,12 @@ of a 2FA device differently. For instance, you can get back into AWS with a
 matching email address and phone number. On the other hand, Google hands out
 single-use backup codes that you can use instead of a 2FA-generated code.
 
-This is the reason that I created <a href="https://www.whatifilosemy2fa.com/">What If I Lose My 2FA</a>.
+This is the reason that I created [What If I Lose My 2FA](https://www.whatifilosemy2fa.com/).
 It gives exactly the information that you need to keep in order to recover your
 account for a variety of services.
 
 I hope it's of use to you! And don't hesitate to fill out the
-<a href="https://yoranbrondsema.typeform.com/to/xd9LJ3">form to propose a service</a>
+[form to propose a service](https://yoranbrondsema.typeform.com/to/xd9LJ3)
 if there's one you'd like to see up there.
 
 ## Some technical specs
@@ -45,7 +45,7 @@ if there's one you'd like to see up there.
 * It stores your choice of services in your browser's local storage. I didn't
   want to deal with a backend.
 * It works offline thanks to service workers! This deserves a shoutout to the
-  maintainers of the <a href="https://github.com/DockYard/ember-service-worker">ember-service-worker</a>
+  maintainers of the [ember-service-worker](https://github.com/DockYard/ember-service-worker)
   addon.
 * Deployed and hosted by Netlify. The Heroku-esque way of automatically
   deploying after a `git push origin master` is so easy. Setting up HTTPS is

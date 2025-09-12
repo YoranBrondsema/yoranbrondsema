@@ -8,6 +8,6 @@
   },
   "author": "Yoran Brondsema",
   "devDependencies": {
-    "wrangler": "^3.32.0"
+    "wrangler": "^4.0.0"
   }
 }

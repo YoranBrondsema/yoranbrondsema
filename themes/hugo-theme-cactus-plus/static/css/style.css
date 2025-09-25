@@ -935,6 +935,8 @@ a.symbol:hover {
 .books li {
   list-style-type: none;
   margin: 20px 0;
+  display: flex;
+  column-gap: 20px;
 }
 
 .books li.favourite .books-title,
@@ -944,11 +946,11 @@ a.symbol:hover {
 
 .books .books-title {
   display: block;
+  flex: 1;
 }
 
-.books .books-title {
-  font-style: italic;
-  display: block;
+.books .books-author {
+  width: 200px;
 }
 
 sup {

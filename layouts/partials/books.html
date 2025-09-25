@@ -19,8 +19,8 @@
 <ul class="books">
   {{ range $.Site.Data.books }}
     <li class="{{ with .favorite }}favourite{{ end }}">
-      <span class="books-title">{{ .title }}</span>
       <span class="books-author">{{ .author }}</span>
+      <span class="books-title">{{ .title }}</span>
     </li>
   {{ end }}
 </ul>

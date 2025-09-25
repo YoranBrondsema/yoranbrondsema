@@ -1,3 +1,35 @@
+- title: "How to Think About Money"
+  author: "Jonathan Clements"
+  favorite: true
+- title: "The Bed of Procrustes: Philosophical and Practical Aphorisms"
+  author: "Nassim Nicholas Taleb"
+- title: "Hell Yeah or No: What's Worth Doing"
+  author: "Derek Sivers"
+- title: "The Sorrows of Young Werther"
+  author: "Johann Wolfgang von Goethe"
+- title: "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones"
+  author: "James Clear"
+- title: "The Old Ways: A Journey on Foot"
+  author: "Robert Macfarlane"
+  favorite: true
+- title: "The Decipherment of Linear B"
+  author: "John Chadwick"
+  favorite: true
+- title: "A Philosophy of Software Design"
+  author: "John Ousterhout"
+  favorite: true
+- title: "The Art of War"
+  author: "Sun Tzu"
+- title: "Debugging: The 9 Indispensable Rules for Finding Even the Most Elusive Software and Hardware Problems"
+  author: "David J. Agans"
+- title: "Théorème vivant"
+  author: "Cédric Villani"
+- title: "Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies"
+  author: "Reid Hoffman"
+- title: "Personal finance met Thomas Guenter"
+  author: "Thomas Guenter"
+- title: "Built to Sell: Creating a Business That Can Thrive Without You"
+  author: "John Warrillow"
 - title: "Fiasco: The Inside Story of a Wall Street Trader"
   author: "Frank Partnoy"
 - title: "Le monte-charge"
@@ -63,8 +95,8 @@
   author: "Emma Sibley"
 - title: "The Master Switch: The Rise and Fall of Information Empires"
   author: "Tim Wu"
-- title: "Eli Schwartz"
-  author: "Product-Led SEO: The Why Behind Building Your Organic Growth Strategy"
+- title: "Product-Led SEO: The Why Behind Building Your Organic Growth Strategy"
+  author: "Eli Schwartz"
 - title: "A Farewell to Arms"
   author: "Ernest Hemingway"
   favorite: true
@@ -226,7 +258,6 @@
   favorite: true
 - title: Mensonge romantique et vérité romanesque
   author: René Girard
-  favorite: true
 - title: "Deep Risk: How History Informs Portfolio Design"
   author: William J. Bernstein
 - title: "Shape Up: Stop Running in Circles and Ship Work that Matters"
@@ -344,7 +375,7 @@
   author: Sandi Metz
   favorite: true
 - title: The Cuckoo's Calling
-  author: Robert Galbraith (pseudonym of J.K. Rowling)
+  author: Robert Galbraith
 - title: "Istanbul: Memories and the City"
   author: Orhan Pamuk
 - title: "Learn Better: Mastering the Skills for Success in Life, Business, and School, or, How to Become an Expert in Just About Anything"

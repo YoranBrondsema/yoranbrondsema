@@ -1,3 +1,11 @@
+- title: "The Geometry of Wealth"
+  author: "Brian Portnoy"
+- title: "Guards! Guards!"
+  author: "Terry Pratchett"
+- title: "Patterns of Enterprise Application Architecture"
+  author: "Martin Fowler"
+- title: "Le Mythe de Sisyphe"
+  author: "Albert Camus"
 - title: "How to Think About Money"
   author: "Jonathan Clements"
   favorite: true
@@ -40,8 +48,8 @@
   favorite: true
 - title: "Accounting Made Simple: Accounting Explained in 100 Pages or Less"
   author: "Mike Piper"
-- title: "Peter May"
-  author: "The Blackhouse"
+- title: "The Blackhouse"
+  author: "Peter May"
   favorite: true
 - title: "Eloquent Ruby"
   author: "Russ Olsen"

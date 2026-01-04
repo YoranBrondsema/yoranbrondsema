@@ -52,12 +52,11 @@ high volatility.
 
 Will this experience change my investment behaviour for the future? No. I'm in
 it for the long run and I'm convinced that the global economy will rebound from
-this. As we wrote in [our answer](https://curvo.eu/how-does-the-coronavirus-impact-my-investments) to a
-reader question on Curvo, the world has suffered from some terrible events
-throughout the 20th century. Just think about World War I (20 million deaths)
-and World War II (70-85 million deaths) for instance. In my eyes, these events
-have been a lot more devastating than what we've seen so far from the
-coronavirus pandemic. Yet the global economy has recovered every single time.
+this. The world has suffered from some terrible events throughout the 20th
+century. Just think about World War I (20 million deaths) and World War II
+(70-85 million deaths) for instance. In my eyes, these events have been a lot
+more devastating than what we've seen so far from the coronavirus pandemic. Yet
+the global economy has recovered every single time.
 
 Of course, maybe this time it's different. The Japanese economy, if we use the
 MSCI Japan index as a measure, reached a peak in 1989 from which it still
